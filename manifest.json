@@ -1,0 +1,13 @@
+﻿{
+    "display_name": "DeepMemory - 深度记忆",
+    "loading_order": 10,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "YourName",
+    "version": "0.1.0",
+    "description": "智能记忆管理系统：自动提取/分类/向量检索/注入。当前状态、聊天记录、状态栏、世界观、设置五大模块。",
+    "homePage": "https://github.com/YourName/SillyTavern-DeepMemory",
+    "auto_update": true
+}
